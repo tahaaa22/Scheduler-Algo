@@ -1,0 +1,14 @@
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+.vs/
+*.o
+*.obj
+*.exe
+*.out
+*.user
+*.suo
+*.pdb
+.DS_Store
+Thumbs.db
